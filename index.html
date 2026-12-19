@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>楊元達 作品集</title>
+<meta name="claude:search" content="後端／全端工程師的作品集網頁，介紹教育部國中小教職員人力資源網、in-jelly 品牌會員與發票點數系統、加盟主 B2B 訂貨平台與 NFT 活動網站。每個專案有背景、角色、技術、流程圖與實際系統截圖。深色開場、群青藍點綴的個人作品集。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0c14);--alt:light-dark(#f4f5fb,#11131f);--ink:light-dark(#14151f,#eceef8);--mute:light-dark(#5b5f72,#a3a8bf);--line:light-dark(#e3e5ef,#23263a);--card:light-dark(#ffffff,#161929);--b:#2f46e0;--b2:light-dark(#e9ecff,#1c2250);--dark:#0d0e18}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,"Noto Sans TC",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Inter,"Noto Sans TC",sans-serif;line-height:1.15;margin:0;letter-spacing:-.01em}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+a{color:var(--b)}img{max-width:100%;display:block}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--dark);color:#eef0fa;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-30% -10% auto auto;width:70%;height:140%;background:radial-gradient(closest-side,rgba(47,70,224,.55),transparent);pointer-events:none}
+.hero .w{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:center;padding-top:72px;padding-bottom:64px}
+.kick{display:inline-block;font-size:14px;color:#b9c2ff;border:1px solid rgba(185,194,255,.35);border-radius:99px;padding:4px 14px;margin-bottom:20px}
+.hero h1{font-size:clamp(40px,5.4vw,58px);font-weight:900}
+.hero h1 small{display:block;font-size:.42em;font-weight:500;color:#a9b0d4;margin-top:10px;letter-spacing:0}
+.hero p{color:#c9cde4;margin:22px 0 26px;max-width:32em;font-size:17px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.tags li{font-size:13.5px;padding:5px 12px;border-radius:8px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+.stage{position:relative;padding-bottom:40px}
+.win{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08)}
+.win i{display:flex;gap:6px;padding:10px 12px;background:#eceef4}
+.win i b{width:10px;height:10px;border-radius:50%;background:#c9ccd8}
+.stage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:center;padding-bottom:0}
+.phone{border-radius:22px;padding:7px;background:#1a1c2b;box-shadow:0 24px 60px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.08)}
+.phone img{border-radius:15px}
+.ph1{transform:rotate(-4deg) translateY(14px)}.ph2{transform:scale(1.06);z-index:1}.ph3{transform:rotate(4deg) translateY(14px)}
+.stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.12);padding-top:26px;gap:16px}
+.stats b{display:block;font-size:30px;font-weight:800;color:#fff}
+.stats span{font-size:14px;color:#a9b0d4}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="hero">
+ <div class="w">
+  <div>
+   <span class="kick">後端／全端工程師</span>
+   <h1>楊元達<small>Yang Yuan Da · Backend / Full-Stack Engineer</small></h1>
+   <p>近 6 年 PHP 開發經驗，其中 4 年以上擔任後端工程師。做過全國性政府資料平台、品牌會員與點數系統、加盟主 B2B 訂貨平台，擅長資料庫設計、SQL 效能優化與第三方服務串接。</p>
+   <ul class="tags"><li>PHP</li><li>Laravel</li><li>MySQL</li><li>Docker</li><li>RESTful API</li><li>Apache／Nginx</li><li>綠界／藍新</li><li>LINE Login</li></ul>
+  </div>
+  <div class="stage">
+   <div class="ph1 phone"><img src="img/ij-invoice.webp" alt="in-jelly 登錄發票頁"></div>
+   <div class="ph2 phone"><img src="img/ij-card.webp" alt="in-jelly 會員卡頁"></div>
+   <div class="ph3 phone"><img src="img/ij-points.webp" alt="in-jelly 點數兌換頁"></div>
+  </div>
+  <div class="stats">
+   <div><b>6 年</b><span>PHP 開發經驗</span></div>
+   <div><b>全國</b><span>國中小學校使用的平台</span></div>
+   <div><b>340 家</b><span>加盟門市使用的訂貨平台</span></div>
+   <div><b>5+</b><span>第三方服務串接</span></div>
+  </div>
+ </div>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:4px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+nav a{flex:none;text-decoration:none;color:var(--mute);padding:8px 14px;border-radius:8px;font-size:15px;font-weight:500}
+nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--alt);outline:none}
+@media(max-width:900px){nav{position:static}}
+</style>
+<nav aria-label="專案"><div class="w">
+ <a href="#hr">國中小教育資料平台</a><a href="#injelly">in-jelly 會員系統</a><a href="#inventory">加盟主訂貨平台</a><a href="#nft">NFT 電競活動</a><a href="#skills">技術與串接</a>
+</div></nav>
+
+<style>
+section.p{padding:88px 0}
+section.p.alt{background:var(--alt)}
+.ph{margin-bottom:28px}
+.co{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.co span{font-size:13.5px;padding:3px 10px;border-radius:6px;background:var(--b2);color:var(--b);font-weight:600}
+.co span.n{background:transparent;color:var(--mute);font-weight:500;padding-left:0}
+.ph h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
+.lead{font-size:18px;color:var(--mute);max-width:44em;margin:14px 0 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+h3{font-size:18px;font-weight:700;margin:0 0 14px}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.list li{padding-left:18px;position:relative}
+.list li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;border-radius:2px;background:var(--b)}
+.list b{display:block;font-weight:700}
+.list span{color:var(--mute);font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}
+.chips span{border:1px solid var(--line);border-radius:6px;padding:2px 10px;font-size:13.5px;color:var(--mute);background:var(--card)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 1px 2px rgba(20,21,31,.04),0 12px 32px rgba(20,21,31,.06)}
+.cap{font-size:13px;color:var(--mute);margin-top:10px}
+.frame{border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 12px 32px rgba(20,21,31,.10);background:#fff}
+.frame i{display:flex;gap:6px;padding:9px 12px;background:#eceef4}.frame i b{width:9px;height:9px;border-radius:50%;background:#c9ccd8}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px;align-items:start}
+.shots .frame{border-radius:18px;padding:6px;background:#1a1c2b;border:0}.shots .frame img{border-radius:13px}
+@media(max-width:760px){.shots{grid-template-columns:minmax(0,1fr)}}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;counter-reset:s}
+.flow li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 16px 14px;position:relative}
+.flow li::before{content:counter(s);display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--b2);color:var(--b);font-size:13px;font-weight:700;margin-bottom:10px}
+.flow li.hot{border-color:var(--b);box-shadow:0 0 0 3px var(--b2)}
+.flow li.hot::before{background:var(--b);color:#fff}
+.flow b{display:block;font-weight:700;margin-bottom:2px}
+.flow span{font-size:14px;color:var(--mute);line-height:1.55;display:block}
+svg text{font-family:"Noto Sans TC",Inter,sans-serif}
+</style>
+
+<section class="p" id="hr">
+ <div class="w">
+  <div class="ph">
+   <div class="co"><span>教育部國教署</span><span>國立清華大學</span><span class="n">後端工程師 · 2025/08 – 2026/12 · 約 20 人團隊</span></div>
+   <h2>國中小教育資料平台：人力資源網 2.0 等三網</h2>
+   <p class="lead">教育部國教署的全國國中小資料平台，供全國縣市與學校承辦人使用，分為人力資源網、學生資源網、學籍管理服務系統，三者共用帳號與學校資料。我在約 20 人的團隊中參與三個系統的後端開發，以人力資源網為主。</p>
+  </div>
+  <div class="two">
+   <div>
+    <h3>我做了什麼</h3>
+    <ul class="list">
+     <li><b>報表開發與改寫</b><span>新增與重寫教職員額、授課管理報表，例如聘用別分析、代理教師年資學歷、員額成長彙整、本土語文認證、圖書館專業人員分析，並配合資料表改版改接新資料來源。</span></li>
+     <li><b>多維度自訂報表引擎</b><span>使用者自選統計單位、學期區間、統計項目與分類維度，交叉產出報表；各統計項目實作共同介面，可持續擴充。</span></li>
+     <li><b>SQL 效能優化</b><span>處理跨學年度分庫查詢，以先去重再關聯、合併逐單位查詢等方式改善速度。</span></li>
+     <li><b>帳號權限與登入</b><span>配合權限改版調整處室權限與首頁公告判斷；新增行動自然人憑證、健保卡登入設定，排除機關憑證登入問題。</span></li>
+     <li><b>資料匯入與 API</b><span>調整教師證、學歷資料匯入的重複資料判斷規則；在校學生人數 API 改接新資料表，調整學籍系統與學生網的資料連動。</span></li>
+     <li><b>三網共通功能</b><span>開發三個系統共用的學校端首頁公告，由後端提供帳號資料並依學校類型控制顯示。</span></li>
+     <li><b>團隊協作</b><span>參與 Code Review 與 CI/CD；前端以 Bootstrap、Tailwind 實作 RWD。</span></li>
+    </ul>
+    <div class="chips"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>Docker</span><span>Ubuntu／WSL</span><span>Bootstrap</span><span>Tailwind</span><span>CI/CD</span></div>
+   </div>
+   <div class="panel">
+    <h3>平台架構</h3>
+    <svg viewBox="0 0 460 300" width="100%" role="img" aria-label="平台架構：單一登入後進入三個系統，三個系統共用帳號與學校資料">
+     <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9aa0b8"/></marker></defs>
+     <g fill="none" stroke="#9aa0b8" stroke-width="1.5" marker-end="url(#ar)"><path d="M175 58V106"/><path d="M230 58V106"/><path d="M285 58V106"/><path d="M80 174V224"/><path d="M230 174V224"/><path d="M380 174V224"/></g>
+     <rect x="130" y="8" width="200" height="50" rx="10" fill="var(--alt)" stroke="var(--line)"/>
+     <text x="230" y="31" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">單一登入</text><text x="230" y="49" text-anchor="middle" font-size="12.5" fill="var(--mute)">帳密＋OTP／自然人憑證</text>
+     <rect x="10" y="108" width="140" height="66" rx="10" fill="#2f46e0"/><text x="80" y="137" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">人力資源網</text><text x="80" y="158" text-anchor="middle" font-size="12.5" fill="#dfe3ff">教職員・員額・授課</text>
+     <rect x="160" y="108" width="140" height="66" rx="10" fill="var(--card)" stroke="var(--line)"/><text x="230" y="137" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">學生資源網</text><text x="230" y="158" text-anchor="middle" font-size="12.5" fill="var(--mute)">新生・學生資料</text>
+     <rect x="310" y="108" width="140" height="66" rx="10" fill="var(--card)" stroke="var(--line)"/><text x="380" y="137" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">學籍管理服務</text><text x="380" y="158" text-anchor="middle" font-size="12.5" fill="var(--mute)">學籍・成績・輔導</text>
+     <rect x="10" y="226" width="440" height="62" rx="10" fill="var(--b2)"/><text x="230" y="252" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">共用資料：帳號權限・年度學校資料</text><text x="230" y="272" text-anchor="middle" font-size="12.5" fill="var(--mute)">每學年度一個資料庫，跨年度查詢需統一學校歸屬規則</text>
+    </svg>
+    <div class="cap">三個系統都有參與，藍色為主要負責的系統</div>
+   </div>
+  </div>
+  <div style="margin:44px auto 0;max-width:760px">
+   <div class="frame"><i><b></b><b></b><b></b></i><img src="img/hr-portal.webp" alt="登入後的系統入口，三個系統並列" loading="lazy"></div>
+   <div class="cap">登入後的系統入口（帳號已遮蔽）</div>
+  </div>
+  <h3 style="margin-top:48px">多維度自訂報表引擎怎麼運作</h3>
+  <ol class="flow">
+   <li><b>統計單位</b><span>依縣市或依學校彙整</span></li>
+   <li><b>學期區間</b><span>跨學年度查詢，每學年度一個資料庫</span></li>
+   <li><b>統計項目</b><span>學校數、新生數、在學生數、畢業生數，可再擴充</span></li>
+   <li><b>分類維度</b><span>學制、性別、班別、原住民族別、國籍、特教與資優類別，子類別逐列展開</span></li>
+   <li class="hot"><b>一個項目一次查詢</b><span>學生先去重再關聯，所有分類值即使為 0 也完整列出</span></li>
+  </ol>
+ </div>
+</section>
+
+<section class="p alt" id="injelly">
+ <div class="w">
+  <div class="ph">
+   <div class="co"><span>貝爾網站國際</span><span class="n">後端工程師 · 3 人團隊 · <a href="https://in-jelly.com.tw/">in-jelly.com.tw</a></span></div>
+   <h2>in-jelly 果凍品牌官網與會員系統</h2>
+   <p class="lead">消費者購買果凍後登錄發票累積點數，用點數兌換商品或購物金，並依點數升級會員等級。官網後端功能全部由我開發。</p>
+  </div>
+  <h3>從發票到點數</h3>
+  <ol class="flow">
+   <li><b>登錄發票</b><span>電子發票掃描 QR、手動輸入、載具輸入，或上傳傳統發票</span></li>
+   <li class="hot"><b>財政部 API 驗證</b><span>串接電子發票 API 驗證發票真偽</span></li>
+   <li><b>累積點數</b><span>驗證通過後累積紅利點數，保留登錄紀錄</span></li>
+   <li><b>會員等級</b><span>依累積點數由銀卡升級金卡</span></li>
+   <li><b>點數兌換</b><span>兌換商品、保冷袋或超商購物金</span></li>
+  </ol>
+  <div class="two" style="margin-top:36px">
+   <ul class="list">
+    <li><b>會員系統與 LINE 快速登入</b><span>會員註冊登入、會員資料、會員卡與等級規則，支援 LINE Login 綁定快速登入。</span></li>
+    <li><b>限時轉盤抽獎活動</b><span>登錄發票取得抽獎資格，後台可即時調整中獎機率與獎項。</span></li>
+   </ul>
+   <ul class="list">
+    <li><b>點數兌換</b><span>兌換品清單、點數扣抵與兌換紀錄。</span></li>
+    <li><b>後台管理</b><span>活動、獎項、兌換品與會員資料管理。</span></li>
+   </ul>
+  </div>
+  <div class="chips"><span>PHP</span><span>Laravel／CodeIgniter</span><span>MySQL</span><span>財政部電子發票 API</span><span>LINE Login</span><span>RESTful API</span></div>
+  <div class="shots">
+   <div><div class="frame"><img src="img/ij-invoice.webp" alt="登錄發票頁" loading="lazy"></div><div class="cap">登錄發票：三種電子發票輸入與傳統發票</div></div>
+   <div><div class="frame"><img src="img/ij-points.webp" alt="點數兌換頁" loading="lazy"></div><div class="cap">點數兌換</div></div>
+   <div><div class="frame"><img src="img/ij-card.webp" alt="會員卡頁" loading="lazy"></div><div class="cap">會員卡：等級、點數與 LINE 快速登入</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="p" id="inventory">
+ <div class="w">
+  <div class="ph">
+   <div class="co"><span>貝爾網站國際</span><span>吾蜂集團</span><span class="n">後端工程師 · 3 人團隊</span></div>
+   <h2>吾蜂集團加盟主 B2B 訂貨平台</h2>
+   <p class="lead">麵匡匡、老先覺、潮味決三個餐飲品牌共用的訂貨平台，約 340 家加盟門市透過它向總部訂貨。前台讓加盟主依品牌訂購商品，後台讓總部管理商品報價、加盟主與訂單。</p>
+  </div>
+  <h3>一筆訂貨的流程</h3>
+  <ol class="flow">
+   <li><b>加盟主登入</b><span>系統依帳號所屬品牌與等級顯示內容</span></li>
+   <li><b>品牌專屬商品</b><span>產品類、器具類，含品項編號、規格與報價</span></li>
+   <li><b>購物車訂貨</b><span>調整數量加入購物車，即時計算總金額</span></li>
+   <li class="hot"><b>總部處理訂單</b><span>確認、付款、出貨、退換貨等狀態管理與匯出</span></li>
+   <li><b>加盟主中心</b><span>查詢訂單、購物金與會員資料</span></li>
+  </ol>
+  <div class="two" style="margin-top:36px">
+   <div>
+    <h3>後台功能</h3>
+    <ul class="list">
+     <li><b>多品牌商品與報價</b><span>依品牌與分類管理品項、規格、單價與上下架，支援批次匯入。</span></li>
+     <li><b>加盟主管理</b><span>加盟主帳號、等級（一般／VIP）、訂單歷史，支援批次匯入與匯出。</span></li>
+     <li><b>訂單管理</b><span>依日期、品牌、分類與狀態篩選，匯出訂單資料。</span></li>
+     <li><b>購物金、公告與文件</b><span>購物金設定與查詢，總部公告與文件下載分類管理。</span></li>
+     <li><b>分層權限</b><span>總管理者與管理者兩種後台角色。</span></li>
+    </ul>
+    <div class="chips"><span>PHP</span><span>MySQL</span><span>B2B 電商</span><span>角色權限</span><span>批次匯入匯出</span><span>Apache／Nginx</span></div>
+   </div>
+   <div>
+    <div class="frame"><i><b></b><b></b><b></b></i><img src="img/wube-admin.webp" alt="後台產品清單" loading="lazy"></div>
+    <div class="cap">後台產品清單：依品牌分類管理品項、規格與單價</div>
+   </div>
+  </div>
+  <div style="margin:40px auto 0;max-width:900px">
+   <div class="frame"><i><b></b><b></b><b></b></i><img src="img/wube-front.webp" alt="前台訂貨專區商品列表" loading="lazy"></div>
+   <div class="cap">前台訂貨專區：加盟主調整數量、加入購物車</div>
+  </div>
+ </div>
+</section>
+
+<section class="p alt" id="nft">
+ <div class="w">
+  <div class="ph">
+   <div class="co"><span>貝爾網站國際</span><span class="n">後端工程師 · 3 人團隊</span></div>
+   <h2>NFT 電競戰隊活動網站</h2>
+   <p class="lead">電競戰隊的 NFT 主題活動網站，後端由我負責。</p>
+  </div>
+  <ol class="flow">
+   <li><b>會員登入</b><span>會員註冊與登入</span></li>
+   <li class="hot"><b>Web3 錢包連結</b><span>會員綁定錢包參與 NFT 活動</span></li>
+   <li><b>活動頁</b><span>活動內容與參與流程</span></li>
+   <li><b>後台管理</b><span>活動與會員資料管理</span></li>
+  </ol>
+ </div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.grid .panel h3{font-size:16px;margin-bottom:8px;color:var(--b)}
+.grid .panel p{margin:0;color:var(--mute);font-size:15px}
+footer{background:var(--dark);color:#eef0fa;padding:64px 0}
+footer h2{font-size:30px;font-weight:800}
+footer p{color:#a9b0d4;margin:10px 0 0}
+footer a{color:#b9c2ff}
+</style>
+<section class="p" id="skills">
+ <div class="w">
+  <div class="ph"><h2>技術與串接經驗</h2></div>
+  <div class="grid">
+   <div class="panel"><h3>後端</h3><p>PHP、Laravel、CodeIgniter、RESTful API、MVC、模組化設計、角色權限</p></div>
+   <div class="panel"><h3>資料庫</h3><p>MySQL、MariaDB、MS SQL、資料表設計、SQL 查詢優化、跨資料庫查詢</p></div>
+   <div class="panel"><h3>第三方串接</h3><p>綠界 ECPay、藍新 NewebPay 金流、物流服務、財政部電子發票 API、LINE Login／LIFF／Messaging API</p></div>
+   <div class="panel"><h3>前端</h3><p>JavaScript、jQuery、Ajax、HTML5、CSS3、Bootstrap、Tailwind CSS、RWD</p></div>
+   <div class="panel"><h3>部署與維運</h3><p>Docker、Linux（Ubuntu）、Apache、Nginx、CI/CD、Git、Cloudflare、Plesk、AWS</p></div>
+   <div class="panel"><h3>協作</h3><p>Code Review、CI/CD 流程、客戶需求分析、與前端團隊協作</p></div>
+  </div>
+ </div>
+</section>
+
+<footer><div class="w">
+ <h2>楊元達 · 後端／全端工程師</h2>
+ <p>Email：a0917831735@gmail.com</p>
+ <p style="font-size:13px">截圖來自實際上線系統；公司專案原始碼不公開，流程圖與架構圖為本人整理。</p>
+</div></footer>
+
+</body>
+</html>
